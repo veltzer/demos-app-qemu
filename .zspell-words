@@ -40,7 +40,6 @@ WLAN
 WiFi
 aarch
 addr
-aren
 bootable
 busybox
 dtc
@@ -66,4 +65,6 @@ utils
 vSwitch
 vmdk
 wakeup
-wouldn
+github
+gmail
+veltzer
